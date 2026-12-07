@@ -36,6 +36,8 @@ ansible-galaxy collection install community.postgresql
 ./setup.sh
 ```
 
+Run it **without** `sudo`.
+
 The setup builds two servers and runs the playbook **as it is**, so production looks exactly as it did on Friday: `pv-db` runs PostgreSQL and Redis with the leaked passwords, `pv-app` has an environment file with them in it.
 
 Read `site.yml`, `group_vars/all.yml` and `templates/pollie.env.j2`. Everything works. That is the problem.
