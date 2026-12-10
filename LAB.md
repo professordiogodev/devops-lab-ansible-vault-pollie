@@ -193,7 +193,7 @@ Resources left behind cost money, keep doors open and pollute the next lab. Remo
 
 Do this **last**, after you have pasted your `verify` output into `SUBMISSION.md` (once you tear down, the lab can no longer be verified).
 
-1. {'Run `./teardown.sh`. It removes the two servers (labelled `lab=ansible-vault-pollie`), their network and the SSH keys. Your vault files, the `.vault_pass` file and answers stay on your machine (the password file is gitignored': 'delete it yourself if you want).'}
+1. Run `./teardown.sh`. It removes the two servers (labelled `lab=ansible-vault-pollie`), their network and the SSH keys. Your vault files, the `.vault_pass` file and answers stay on your machine (the password file is gitignored, so delete it yourself if you want).
 
 Then run the proof:
 
